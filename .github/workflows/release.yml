@@ -119,3 +119,12 @@ jobs:
         run: |
           echo "::error::CurseForge refused the CF_API_KEY token (HTTP $CODE), so it got no file. Set an API token of the project author (CurseForge account settings, API tokens; not a CurseForge for Studios key) with gh secret set CF_API_KEY --repo $GITHUB_REPOSITORY, then: gh workflow run release.yml --ref $GITHUB_REF_NAME"
           exit 1
+
+      - name: Tell foreverdata.danpiel.net
+        # foreverdata.danpiel.net serves this data as a public API and MCP server. Asked here, it
+        # takes the new release now instead of at its next check, five minutes at most away: a failure changes nothing.
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          curl -fsS -m 20 -X POST https://foreverdata.danpiel.net/v1/refresh ||
+            echo "::warning::foreverdata.danpiel.net did not answer; it takes the release at its next check"
