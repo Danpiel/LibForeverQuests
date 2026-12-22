@@ -25,6 +25,9 @@ of the data you ship or publish keeps [NOTICE.md](NOTICE.md), or its credit line
 - In an addon: embed it (LibStub first, then `Libs\LibForeverQuests\lib.xml`), or let the BigWigs packager
   fetch it through `.pkgmeta` (README.md, "Using it").
 - A release zip: https://github.com/Danpiel/LibForeverQuests/releases/latest
+- The data as a public API and MCP server, always the newest release, free and with no key:
+  https://foreverdata.danpiel.net (`/v1/quests/{id}`, `/v1/quests/{id}/chain`, `/v1/quests?zone=`); MCP at
+  `https://foreverdata.danpiel.net/mcp`. https://foreverdata.danpiel.net/llms.txt describes it all.
 - The data without the game, as JSON:
   https://raw.githubusercontent.com/Danpiel/LibForeverQuests/main/dataset/forever-quests.json
   `{ build, quests: { id: { title, level, min_level, side, races, classes, kind, repeatable, reset, zone,

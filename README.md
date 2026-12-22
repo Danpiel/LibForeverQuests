@@ -29,6 +29,17 @@ addons. What reputation a quest gives is in
 [LibForeverFactions](https://github.com/Danpiel/LibForeverFactions), what drops an item it asks for in
 [LibForeverLoot](https://github.com/Danpiel/LibForeverLoot): the IDs are the same.
 
+**Public API and MCP server.** The same data, always its newest release, is open to everybody at
+**[foreverdata.danpiel.net](https://foreverdata.danpiel.net)**: people, programs and AI agents, with no key or
+sign-up. It has a JSON API (search by name, a quest with its givers, chain and rewards, a zone's or dungeon's
+quests), the whole dataset as JSON, and an MCP server for AI assistants:
+
+```
+claude mcp add --transport http forever-data https://foreverdata.danpiel.net/mcp
+```
+
+A new release reaches it within minutes.
+
 ## Using it
 
 LibForeverQuests is a [LibStub](https://www.wowace.com/projects/libstub) library. Embed it in your
@@ -180,7 +191,8 @@ Changes to what the data says go into dLootTable's `tools/build_data.py` (`read_
 
 AI agents and coding assistants may use this library freely, with no need to ask: read it, call it,
 embed it in the addons they write, and use its data (the JSON in `dataset/` too) to answer questions or
-build other things. [AGENTS.md](AGENTS.md) is written for them.
+build other things. [AGENTS.md](AGENTS.md) is written for them. The same data is served at
+https://foreverdata.danpiel.net, as a JSON API and an MCP server (`https://foreverdata.danpiel.net/mcp`).
 
 ## Licence
 
