@@ -15971,7 +15971,7 @@
   },
   "286415": {
    "name": "Reliquary of Tyr",
-   "quality": 4
+   "quality": 3
   },
   "286426": {
    "name": "Honorbound Cloak",
@@ -26534,6 +26534,14 @@
     1445,
     0.677,
     0.489
+   ]
+  },
+  "12959": {
+   "name": "Nergal",
+   "place": [
+    1449,
+    0.4328,
+    0.0778
    ]
   },
   "12997": {
@@ -44438,6 +44446,14 @@
   "180570": {
    "name": "Keg"
   },
+  "180715": {
+   "name": "Holly Preserver",
+   "place": [
+    1454,
+    0.5328,
+    0.6712
+   ]
+  },
   "19024": {
    "name": "Hidden Shrine"
   },
@@ -45635,7 +45651,6 @@
    "ends": [
     "n256386"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 10,
    "objectives": [
@@ -135426,7 +135441,6 @@
    "ends": [
     "n13418"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 40,
    "objectives": [
@@ -135987,6 +136001,9 @@
   "8799": {
    "category": 22,
    "cost": 50000,
+   "ends": [
+    "o180715"
+   ],
    "level": 60,
    "min_level": 40,
    "objectives": [
@@ -152915,6 +152932,9 @@
    "zone": 16941
   },
   "94266": {
+   "ends": [
+    "n262388"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
@@ -153738,6 +153758,9 @@
    "zone": 16941
   },
   "94303": {
+   "ends": [
+    "n12959"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
