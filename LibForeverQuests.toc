@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: LibForeverQuests
+## Notes: WoW Forever's quests: who gives and takes them, the quests before them, what they ask for and give, for other addons
+## Notes-deDE: Die Quests von WoW Forever: wer sie vergibt und annimmt, die Quests davor, ihre Ziele und Belohnungen, für andere Addons
+## Notes-esES: Las misiones de WoW Forever: quién las da y las recibe, las misiones previas, sus objetivos y recompensas, para otros addons
+## Notes-esMX: Las misiones de WoW Forever: quién las da y las recibe, las misiones previas, sus objetivos y recompensas, para otros addons
+## Notes-frFR: Les quêtes de WoW Forever : qui les donne et les reçoit, les quêtes préalables, leurs objectifs et récompenses, pour d'autres addons
+## Notes-itIT: Le missioni di WoW Forever: chi le dà e chi le riceve, le missioni precedenti, i loro obiettivi e le ricompense, per altri addon
+## Notes-koKR: WoW Forever의 퀘스트: 주는 이와 받는 이, 선행 퀘스트, 목표와 보상을 다른 애드온에 제공합니다
+## Notes-ptBR: As missões de WoW Forever: quem as dá e as recebe, as missões anteriores, seus objetivos e recompensas, para outros addons
+## Notes-ruRU: Задания WoW Forever: кто их выдаёт и принимает, предыдущие задания, цели и награды, для других аддонов
+## Notes-zhCN: 为其他插件提供 WoW Forever 的任务：接取与交付对象、前置任务、目标与奖励
+## Notes-zhTW: 為其他插件提供 WoW Forever 的任務：接取與交付對象、前置任務、目標與獎勵
+## Author: Danpiel
+## Version: 2026.12.22
+## X-License: MIT
+## X-Category: Library
+## X-Website: https://github.com/Danpiel/LibForeverQuests
+
+LibStub\LibStub.lua
+lib.xml

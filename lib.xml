@@ -1,0 +1,8 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<!-- LibForeverQuests-1.0: include this file from an addon that embeds it (LibStub first). -->
+	<Script file="LibForeverQuests.lua"/>
+	<Script file="Data\Quests.lua"/>
+	<Script file="Data\Places.lua"/>
+	<Script file="Data\Names.lua"/>
+	<Script file="Loaded.lua"/>
+</Ui>

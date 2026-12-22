@@ -1,0 +1,121 @@
+# A version tag (v2026.12.14) runs the tests, builds LibForeverQuests-<version>.zip with the BigWigs
+# packager and publishes a GitHub release with the zip. The release notes are the "## <version>"
+# section of CHANGELOG.md.
+#
+# It also runs by workflow_dispatch on a tag: the update workflow starts it that way (a tag
+# pushed with a workflow's own token starts no workflow), and so can you, for a tag whose release
+# failed: gh workflow run release.yml --ref v2026.12.14
+#
+# The zip also goes to the library's project on CurseForge. That needs two things: the project's ID
+# in "## X-Curse-Project-ID" of LibForeverQuests.toc and an API token of the project's author in the
+# repository secret CF_API_KEY (gh secret set CF_API_KEY --repo Danpiel/LibForeverQuests). Without
+# either of them the packager skips CurseForge and the run only makes the GitHub release. A token
+# CurseForge refuses doesn't take the GitHub release down with it (the packager drops every upload
+# when one fails): the run makes the GitHub release without CurseForge and then fails, saying so. With
+# the token set right, run it again on the tag (gh workflow run release.yml --ref v<version>) for
+# CurseForge. (WowAce creates no projects of its own any more: its "Start Your Project" leads to
+# CurseForge.)
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Check the version and take its release notes
+        id: version
+        env:
+          HAS_CF_KEY: ${{ secrets.CF_API_KEY != '' }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          if [[ $GITHUB_REF_TYPE != tag ]] || ! [[ $version =~ ^[0-9]+(\.[0-9]+)*$ ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME is not v<version>"
+            exit 1
+          fi
+          toc_version=$(tr -d '\r' < LibForeverQuests.toc | awk -F': *' '/^## Version:/ { print $2; exit }')
+          if [[ $version != "$toc_version" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match ## Version: $toc_version in LibForeverQuests.toc"
+            exit 1
+          fi
+          # The section between "## <version>" and the next "## " heading, without leading blank lines.
+          tr -d '\r' < CHANGELOG.md | awk -v v="$version" '
+            /^## / { if (found) exit; found = ($2 == v); next }
+            found && (started || NF) { started = 1; print }
+          ' > RELEASE-NOTES.md
+          if ! grep -q '[^[:space:]]' RELEASE-NOTES.md; then
+            echo "::error::CHANGELOG.md has no notes under \"## $version\""
+            exit 1
+          fi
+          project=$(tr -d '\r' < LibForeverQuests.toc | awk -F': *' '/^## X-Curse-Project-ID:/ { print $2; exit }')
+          if [[ -z $project ]]; then
+            echo "::warning::LibForeverQuests.toc has no ## X-Curse-Project-ID: nothing is uploaded to CurseForge"
+          elif [[ $HAS_CF_KEY != true ]]; then
+            echo "::warning::The repository secret CF_API_KEY is not set: nothing is uploaded to CurseForge"
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Check the CurseForge token
+        id: cf
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          if [[ -z $CF_API_KEY ]]; then
+            echo "use=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "X-Api-Token: $CF_API_KEY" https://wow.curseforge.com/api/game/versions || true)
+          if [[ $code == 200 ]]; then
+            echo "use=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::CurseForge refused the CF_API_KEY token (HTTP $code): the GitHub release only"
+            echo "use=false" >> "$GITHUB_OUTPUT"
+            echo "refused=$code" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run the tests
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1
+          lua5.1 tests/run.lua enUS
+          lua5.1 tests/run.lua ruRU
+
+      - name: Package and upload
+        uses: BigWigsMods/packager@v2
+        with:
+          # -u keeps the LF line endings of the repository in the zip.
+          args: -u -n "LibForeverQuests-${{ steps.version.outputs.version }}:LibForeverQuests-${{ steps.version.outputs.version }}"
+          pandoc: false
+        env:
+          CF_API_TOKEN: ${{ steps.cf.outputs.use == 'true' && secrets.CF_API_KEY || '' }}
+          GH_API_TOKEN: ${{ github.token }}
+
+      - name: Title the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          {
+            cat RELEASE-NOTES.md
+            echo
+            echo "**Use:** embed the \`LibForeverQuests\` folder in your addon (include \`lib.xml\` after LibStub), or unpack the zip into \`World of Warcraft\\_forever_\\Interface\\AddOns\` to load it on its own. README.md has the API."
+          } > github-notes.md
+          gh release edit "$GITHUB_REF_NAME" --title "$VERSION" --notes-file github-notes.md
+
+      - name: Say CurseForge got nothing
+        if: steps.cf.outputs.refused != ''
+        env:
+          CODE: ${{ steps.cf.outputs.refused }}
+        run: |
+          echo "::error::CurseForge refused the CF_API_KEY token (HTTP $CODE), so it got no file. Set an API token of the project author (CurseForge account settings, API tokens; not a CurseForge for Studios key) with gh secret set CF_API_KEY --repo $GITHUB_REPOSITORY, then: gh workflow run release.yml --ref $GITHUB_REF_NAME"
+          exit 1

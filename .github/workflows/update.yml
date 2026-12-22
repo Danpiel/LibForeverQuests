@@ -1,0 +1,143 @@
+# Three times a day (13:47, 21:47 and 5:47 UTC: the first after EG Link puts out its day's data,
+# about 11:30 UTC, the others take a new client build, hotfixes or AllTheThings' changes sooner):
+# builds LibForeverQuests' data afresh with dLootTable's build (github.com/Danpiel/dLootTable,
+# its tools/) from the newest WoW Forever client build wago.tools has, the newest hotfix cache
+# raidbots has verified for it, EG Link, Chain Reaction's players' game data (cr.danpiel.net's
+# export, which dLootTable's tools/fetch_sources.sh fetches) and AllTheThings, without QuestieDB's traces (no licence)
+# and without the private-server emulators' data. When the data changed, it commits it as the
+# next version (tools/bump.sh: the date), tags it and starts the release on that tag (release.yml).
+#
+# A build that lost many quests, or who gives many of them (tools/make_data.py), commits nothing and fails the
+# run, so that it gets looked at: sources that failed take quests away far more often than the game
+# does. Run it by hand from the Actions tab (Run workflow) to check now, or with another dLootTable
+# ref; "allow_loss" writes the data all the same, when the loss is meant.
+#
+# Then the data is checked against WoW Forever's own data (dLootTable's tools/verify_export.py): the
+# client build's tables and the server's hotfixes, every item, ID and name the dataset has. A
+# difference the last release didn't have stops the run before anything is committed (the report is
+# in the run's summary); "allow_differences" releases all the same. A release's notes say it passed.
+#
+# A tag pushed with the workflow's own token starts no workflow, but a workflow_dispatch does: the
+# release is started that way.
+name: Update data
+
+on:
+  schedule:
+    - cron: "47 5,13,21 * * *"
+  workflow_dispatch:
+    inputs:
+      dloottable_ref:
+        description: "dLootTable's branch, tag or commit whose build to use"
+        default: main
+      allow_loss:
+        description: "Write the data even when many quests went missing (a loss that's meant)"
+        type: boolean
+        default: false
+      allow_differences:
+        description: "Release even when the data differs from the game's own tables in new ways"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Check out dLootTable's build
+        uses: actions/checkout@v7
+        with:
+          repository: Danpiel/dLootTable
+          ref: ${{ inputs.dloottable_ref || 'main' }}
+          path: dlt
+
+      - name: Check that the build can export the quests
+        run: |
+          if ! grep -q -- '--export-quests' dlt/tools/build_data.py || ! grep -q -- '--raidbots' dlt/tools/read_hotfixes.py || ! [ -f dlt/tools/verify_export.py ]; then
+            echo "::error::dLootTable's build (${{ inputs.dloottable_ref || 'main' }}) has no --export-quests, --raidbots or tools/verify_export.py: push dLootTable's tools first"
+            exit 1
+          fi
+
+      - name: Install Lua 5.1
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1
+
+      - name: Pick the newest client build
+        id: build
+        run: echo "build=$(python3 dlt/tools/sources.py newest-build dlt/cache)" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the game's tables between runs
+        uses: actions/cache@v4
+        with:
+          path: dlt/cache/db2
+          key: db2-${{ steps.build.outputs.build }}-${{ hashFiles('dlt/tools/sources.py') }}
+          restore-keys: |
+            db2-${{ steps.build.outputs.build }}-
+            db2-
+
+      # (a site that doesn't answer: the build then takes the guild's data as it last was, not none)
+      - name: Keep Chain Reaction's players' data between runs
+        uses: actions/cache@v4
+        with:
+          path: dlt/cache/crdata
+          key: crdata-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: crdata-
+
+      - name: Fetch the sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NO_EMULATORS: "1"
+          QUESTIE: "0"
+        run: bash dlt/tools/fetch_sources.sh dlt/cache
+
+      - name: Take the server's newest hotfixes (raidbots' cache)
+        run: python3 dlt/tools/read_hotfixes.py --raidbots --build "${{ steps.build.outputs.build }}"
+
+      - name: Build the data
+        run: |
+          python3 dlt/tools/build_data.py --cache dlt/cache --build "${{ steps.build.outputs.build }}" \
+            --no-emulators --no-questie --no-needroll --export-quests "$RUNNER_TEMP/quests.json"
+          python3 tools/make_data.py "$RUNNER_TEMP/quests.json" --notes "$RUNNER_TEMP/changes.md" \
+            ${{ inputs.allow_loss && '--allow-loss' || '' }}
+          # (the cache keeps only this build's tables of WoW Forever's client)
+          find dlt/cache/db2 -name '*-1.*.csv' ! -name "*-${{ steps.build.outputs.build }}.csv" \
+            ! -name "*-${{ steps.build.outputs.build }}-*.csv" -delete
+
+      - name: Check the data against WoW Forever's own tables
+        run: |
+          git show HEAD:dataset/forever-quests.json > "$RUNNER_TEMP/released.json" 2> /dev/null || : > "$RUNNER_TEMP/released.json"
+          status=0
+          python3 dlt/tools/verify_export.py quests dataset/forever-quests.json --cache dlt/cache \
+            --baseline "$RUNNER_TEMP/released.json" --report "$RUNNER_TEMP/verify.md" --notes "$RUNNER_TEMP/changes.md" \
+            ${{ inputs.allow_differences && '--allow-new' || '' }} || status=$?
+          if [ -f "$RUNNER_TEMP/verify.md" ]; then cat "$RUNNER_TEMP/verify.md" >> "$GITHUB_STEP_SUMMARY"; fi
+          exit $status
+
+      - name: Commit, tag and start the release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- Data dataset; then
+            echo "No change in the data today." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          lua5.1 tests/run.lua enUS
+          lua5.1 tests/run.lua ruRU
+          version=$(bash tools/bump.sh "$RUNNER_TEMP/changes.md")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Data dataset LibForeverQuests.toc LibForeverQuests.lua CHANGELOG.md
+          git commit -q -m "Data $version" -m "$(cat "$RUNNER_TEMP/changes.md")"
+          git tag "v$version"
+          git push --atomic origin HEAD:main "refs/tags/v$version"
+          gh workflow run release.yml --ref "v$version"
+          { echo "## Released $version"; echo; cat "$RUNNER_TEMP/changes.md"; } >> "$GITHUB_STEP_SUMMARY"

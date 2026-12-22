@@ -1,0 +1,15 @@
+# BigWigs packager settings, used by .github/workflows/release.yml (and by an addon that embeds the
+# library through its own .pkgmeta externals).
+package-as: LibForeverQuests
+
+# Written by the release workflow from this version's section of CHANGELOG.md; not in git.
+manual-changelog:
+  filename: RELEASE-NOTES.md
+  markup-type: markdown
+
+ignore:
+  - tests
+  - tools
+  - dataset
+  # The packager would ship the generated notes; CHANGELOG.md already has them.
+  - RELEASE-NOTES.md
