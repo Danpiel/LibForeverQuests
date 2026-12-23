@@ -3297,6 +3297,10 @@
    "name": "Vosh'gajin's Snakestone",
    "quality": 1
   },
+  "13354": {
+   "name": "Ectoplasmic Resonator",
+   "quality": 1
+  },
   "13356": {
    "name": "Somatic Intensifier",
    "quality": 1
@@ -15125,22 +15129,6 @@
    "name": "Stolen Weapon",
    "quality": 1
   },
-  "280882": {
-   "name": "Demonheart Spaulders",
-   "quality": 4
-  },
-  "280903": {
-   "name": "Shoulders of Glory",
-   "quality": 4
-  },
-  "280906": {
-   "name": "Sabatons of Glory",
-   "quality": 4
-  },
-  "280909": {
-   "name": "Pauldrons of Glory",
-   "quality": 4
-  },
   "280911": {
    "name": "Spiked Collar",
    "quality": 1
@@ -24876,8 +24864,8 @@
    "name": "Smokey LaRue",
    "place": [
     1423,
-    0.7084,
-    0.4843
+    0.7085,
+    0.4845
    ]
   },
   "11034": {
@@ -24916,8 +24904,8 @@
    "name": "Duke Nicholas Zverenhoff",
    "place": [
     1423,
-    0.7156,
-    0.5014
+    0.7157,
+    0.501
    ]
   },
   "11044": {
@@ -27007,7 +26995,7 @@
    "place": [
     1416,
     0.6223,
-    0.5902
+    0.5905
    ]
   },
   "13841": {
@@ -27165,7 +27153,7 @@
    "place": [
     1444,
     0.7694,
-    0.3734
+    0.3729
    ]
   },
   "14358": {
@@ -27337,8 +27325,8 @@
    "name": "Master Smith Burninate",
    "place": [
     1427,
-    0.3865,
-    0.2836
+    0.3869,
+    0.2835
    ]
   },
   "14627": {
@@ -27674,7 +27662,7 @@
    "place": [
     1417,
     0.733,
-    0.2981
+    0.2985
    ]
   },
   "1504": {
@@ -27959,8 +27947,8 @@
    "name": "Horde Warbringer",
    "place": [
     1416,
-    0.6306,
-    0.5983
+    0.6309,
+    0.5986
    ]
   },
   "15351": {
@@ -28055,7 +28043,7 @@
    "name": "Gryth Thurden",
    "place": [
     1455,
-    0.5563,
+    0.557,
     0.4804
    ]
   },
@@ -28804,8 +28792,8 @@
    "name": "Archmage Lan'dalock",
    "place": [
     1416,
-    0.1532,
-    0.7395
+    0.1535,
+    0.7393
    ]
   },
   "2077": {
@@ -28940,8 +28928,8 @@
    "name": "Owen Thadd",
    "place": [
     1458,
-    0.7373,
-    0.3307
+    0.7368,
+    0.3306
    ]
   },
   "211033": {
@@ -29999,8 +29987,8 @@
    "name": "Toron Rockhoof",
    "place": [
     2482,
-    0.6894,
-    0.4745
+    0.6893,
+    0.4742
    ]
   },
   "2439": {
@@ -31855,8 +31843,8 @@
    "name": "Friz Frazzlespark",
    "place": [
     2548,
-    0.7713,
-    0.5291
+    0.7715,
+    0.529
    ]
   },
   "255898": {
@@ -32363,6 +32351,14 @@
     0.4763
    ]
   },
+  "257743": {
+   "name": "Hastings",
+   "place": [
+    1430,
+    0.4705,
+    0.7534
+   ]
+  },
   "257753": {
    "name": "Curious Crow",
    "place": [
@@ -32391,16 +32387,16 @@
    "name": "Eastsea Buccaneer",
    "place": [
     2548,
-    0.8678,
-    0.3847
+    0.8663,
+    0.3877
    ]
   },
   "257910": {
    "name": "Eastsea Musketeer",
    "place": [
     2548,
-    0.8721,
-    0.3874
+    0.8683,
+    0.3879
    ]
   },
   "257915": {
@@ -32679,8 +32675,8 @@
    "name": "Dunston Willis",
    "place": [
     2548,
-    0.687,
-    0.126
+    0.6872,
+    0.1254
    ]
   },
   "259084": {
@@ -33179,6 +33175,14 @@
   "262006": {
    "name": "Twilight Ritual Circle"
   },
+  "262016": {
+   "name": "Fallen Adventurer",
+   "place": [
+    1422,
+    0.3813,
+    0.7238
+   ]
+  },
   "262031": {
    "name": "Sister Rowland",
    "place": [
@@ -33196,6 +33200,14 @@
     2548,
     0.6051,
     0.8532
+   ]
+  },
+  "262044": {
+   "name": "Zelizax",
+   "place": [
+    1452,
+    0.5766,
+    0.881
    ]
   },
   "262049": {
@@ -33597,8 +33609,8 @@
    "name": "Aisarra Nightmeadow",
    "place": [
     2482,
-    0.7095,
-    0.5119
+    0.7103,
+    0.5108
    ]
   },
   "2648": {
@@ -34685,8 +34697,8 @@
    "name": "Guard Jameson",
    "place": [
     1445,
-    0.656,
-    0.454
+    0.6555,
+    0.4556
    ]
   },
   "271181": {
@@ -34987,22 +34999,27 @@
    ]
   },
   "276730": {
-   "name": "Swift Stormsaber"
+   "name": "Swift Stormsaber",
+   "place": [
+    1457,
+    0.3834,
+    0.1585
+   ]
   },
   "276731": {
    "name": "Swift Mistsaber",
    "place": [
     1457,
-    0.3798,
-    0.1563
+    0.3824,
+    0.1562
    ]
   },
   "276732": {
    "name": "Swift Frostsaber",
    "place": [
     1457,
-    0.3801,
-    0.1558
+    0.3808,
+    0.1542
    ]
   },
   "276734": {
@@ -35981,8 +35998,8 @@
    "name": "Archmage Timear",
    "place": [
     1416,
-    0.154,
-    0.7393
+    0.1543,
+    0.7395
    ]
   },
   "3144": {
@@ -36952,8 +36969,8 @@
    "name": "Dungar Longdrink",
    "place": [
     1453,
-    0.7125,
-    0.7251
+    0.7127,
+    0.725
    ]
   },
   "3521": {
@@ -37606,7 +37623,7 @@
    "place": [
     1424,
     0.5144,
-    0.585
+    0.5847
    ]
   },
   "3981": {
@@ -38299,7 +38316,7 @@
    "place": [
     1445,
     0.3506,
-    0.3829
+    0.3825
    ]
   },
   "4508": {
@@ -38327,7 +38344,7 @@
    "place": [
     1458,
     0.6343,
-    0.486
+    0.4858
    ]
   },
   "4556": {
@@ -38335,7 +38352,7 @@
    "place": [
     1458,
     0.6181,
-    0.4195
+    0.4194
    ]
   },
   "4563": {
@@ -38676,8 +38693,8 @@
    "name": "Lelanai",
    "place": [
     1457,
-    0.3793,
-    0.1562
+    0.3806,
+    0.1542
    ]
   },
   "4731": {
@@ -38716,8 +38733,8 @@
    "name": "Jartsam",
    "place": [
     1457,
-    0.3829,
-    0.1623
+    0.3831,
+    0.1604
    ]
   },
   "476": {
@@ -38783,16 +38800,16 @@
    "name": "\"Swamp Eye\" Jarl",
    "place": [
     1445,
-    0.5544,
-    0.2638
+    0.5543,
+    0.2635
    ]
   },
   "4794": {
    "name": "Morgan Stern",
    "place": [
     1445,
-    0.664,
-    0.454
+    0.6634,
+    0.4544
    ]
   },
   "48": {
@@ -38839,8 +38856,8 @@
    "name": "\"Stinky\" Ignatz",
    "place": [
     1445,
-    0.4689,
-    0.1761
+    0.4688,
+    0.1763
    ]
   },
   "4883": {
@@ -38879,8 +38896,8 @@
    "name": "Caz Twosprocket",
    "place": [
     1445,
-    0.646,
-    0.504
+    0.6476,
+    0.5038
    ]
   },
   "4943": {
@@ -38895,24 +38912,24 @@
    "name": "Captain Garran Vimes",
    "place": [
     1445,
-    0.682,
-    0.486
+    0.6821,
+    0.4857
    ]
   },
   "4947": {
    "name": "Theramore Lieutenant",
    "place": [
     1445,
-    0.681,
-    0.482
+    0.6505,
+    0.4707
    ]
   },
   "4948": {
    "name": "Adjutant Tesoran",
    "place": [
     1445,
-    0.68,
-    0.481
+    0.6804,
+    0.4816
    ]
   },
   "4949": {
@@ -38983,8 +39000,8 @@
    "name": "Archmage Tervosh",
    "place": [
     1445,
-    0.5968,
-    0.4123
+    0.6303,
+    0.4526
    ]
   },
   "4968": {
@@ -39083,8 +39100,8 @@
    "name": "Balos Jacken",
    "place": [
     1445,
-    0.36,
-    0.542
+    0.3612,
+    0.5429
    ]
   },
   "5111": {
@@ -39297,8 +39314,8 @@
    "name": "Itharius",
    "place": [
     1435,
-    0.1365,
-    0.7154
+    0.1367,
+    0.7159
    ]
   },
   "5362": {
@@ -40919,7 +40936,7 @@
    "name": "Innkeeper Allison",
    "place": [
     1453,
-    0.6041,
+    0.6039,
     0.7522
    ]
   },
@@ -41593,7 +41610,7 @@
    "name": "Winterfall Ursa",
    "place": [
     1452,
-    0.6765,
+    0.6748,
     0.3774
    ]
   },
@@ -41601,8 +41618,8 @@
    "name": "Winterfall Shaman",
    "place": [
     1452,
-    0.6747,
-    0.3694
+    0.675,
+    0.3698
    ]
   },
   "7440": {
@@ -41610,7 +41627,7 @@
    "place": [
     1452,
     0.6677,
-    0.3565
+    0.3563
    ]
   },
   "7441": {
@@ -44554,8 +44571,8 @@
    "name": "Loose Dirt",
    "place": [
     1445,
-    0.5546,
-    0.2597
+    0.5543,
+    0.2592
    ]
   },
   "20992": {
@@ -44563,18 +44580,23 @@
    "place": [
     1445,
     0.2964,
-    0.485
+    0.4851
    ]
   },
   "21015": {
-   "name": "Hoofprints"
+   "name": "Hoofprints",
+   "place": [
+    1445,
+    0.2971,
+    0.4768
+   ]
   },
   "21016": {
    "name": "Hoofprints",
    "place": [
     1445,
-    0.2971,
-    0.4753
+    0.2968,
+    0.476
    ]
   },
   "21042": {
@@ -44582,7 +44604,7 @@
    "place": [
     1445,
     0.2979,
-    0.4817
+    0.4823
    ]
   },
   "2289": {
@@ -51042,7 +51064,6 @@
    "ends": [
     "n4794"
    ],
-   "ends_told": true,
    "leads_in": [
     1260
    ],
@@ -51159,6 +51180,9 @@
    "zone": 15
   },
   "1219": {
+   "ends": [
+    "n4947"
+   ],
    "level": 35,
    "min_level": 30,
    "objectives": [
@@ -51214,7 +51238,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 35,
    "min_level": 30,
    "objectives": [
@@ -51284,7 +51307,6 @@
    "ends": [
     "n4794"
    ],
-   "ends_told": true,
    "level": 37,
    "min_level": 30,
    "money": 4000,
@@ -51680,7 +51702,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 40,
    "min_level": 30,
    "objectives": [
@@ -51702,7 +51723,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 35,
    "min_level": 30,
    "objectives": [
@@ -51724,7 +51744,6 @@
    "ends": [
     "n4794"
    ],
-   "ends_told": true,
    "level": 40,
    "min_level": 33,
    "objectives": [
@@ -51752,6 +51771,9 @@
    "zone": 15
   },
   "1259": {
+   "ends": [
+    "n4948"
+   ],
    "level": 40,
    "min_level": 30,
    "requires": [
@@ -52206,7 +52228,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 38,
    "min_level": 30,
    "requires": [
@@ -52221,6 +52242,9 @@
    "zone": 15
   },
   "1286": {
+   "ends": [
+    "n5089"
+   ],
    "level": 38,
    "min_level": 30,
    "requires": [
@@ -52238,7 +52262,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 38,
    "min_level": 30,
    "requires": [
@@ -52386,7 +52409,6 @@
    "ends": [
     "n4941"
    ],
-   "ends_told": true,
    "level": 35,
    "min_level": 30,
    "objectives": [
@@ -52435,7 +52457,6 @@
    "ends": [
     "n4944"
    ],
-   "ends_told": true,
    "level": 35,
    "min_level": 30,
    "requires": [
@@ -95145,8 +95166,25 @@
    "zone": 28
   },
   "5227": {
-   "level": 0,
+   "level": 58,
    "min_level": 50,
+   "objectives": [
+    [
+     "item",
+     13320,
+     1
+    ],
+    [
+     "item",
+     13354,
+     4
+    ],
+    [
+     "item",
+     14047,
+     4
+    ]
+   ],
    "repeatable": true,
    "requires_any": [
     5225,
@@ -95155,7 +95193,9 @@
    "starts": [
     "o176392"
    ],
-   "title": "Gahrron's Withering Cauldron"
+   "title": "Gahrron's Withering Cauldron",
+   "xp": 625,
+   "zone": 28
   },
   "5228": {
    "ends": [
@@ -112826,6 +112866,9 @@
    "zone": 2597
   },
   "7165": {
+   "ends": [
+    "n13840"
+   ],
    "level": 60,
    "min_level": 51,
    "objectives": [
@@ -114118,8 +114161,16 @@
    "instances": [
     429
    ],
-   "level": 0,
-   "min_level": 54,
+   "kind": "dungeon",
+   "level": 60,
+   "min_level": 56,
+   "objectives": [
+    [
+     "item",
+     18250,
+     1
+    ]
+   ],
    "repeatable": true,
    "requires": [
     5525
@@ -114127,7 +114178,9 @@
    "starts": [
     "n14338"
    ],
-   "title": "Free Knot! (Repeatable)"
+   "title": "Free Knot!",
+   "xp": 650,
+   "zone": 2557
   },
   "743": {
    "ends": [
@@ -122624,7 +122677,6 @@
    "ends": [
     "n15021"
    ],
-   "ends_told": true,
    "kind": "pvp",
    "level": 55,
    "min_level": 50,
@@ -123461,7 +123513,6 @@
    "zone": 4
   },
   "81919": {
-   "classes": 1028,
    "ends": [
     "n7506"
    ],
@@ -134109,7 +134160,6 @@
      5
     ]
    ],
-   "side": 1,
    "starts": [
     "n235903"
    ],
@@ -137444,6 +137494,9 @@
      5
     ]
    ],
+   "requires": [
+    89001
+   ],
    "rewards": [
     [
      290333,
@@ -137495,9 +137548,8 @@
      1
     ]
    ],
-   "requires_any": [
-    89228,
-    91610
+   "requires": [
+    89228
    ],
    "side": 1,
    "starts": [
@@ -137813,6 +137865,9 @@
      13755,
      10
     ]
+   ],
+   "requires": [
+    89001
    ],
    "side": 1,
    "starts": [
@@ -139057,7 +139112,6 @@
    "ends": [
     "n16033"
    ],
-   "ends_told": true,
    "instances": [
     229
    ],
@@ -139286,6 +139340,9 @@
     "n16033"
    ],
    "ends_told": true,
+   "instances": [
+    229
+   ],
    "kind": "dungeon",
    "level": 60,
    "min_level": 58,
@@ -140998,6 +141055,9 @@
      5
     ]
    ],
+   "requires": [
+    91488
+   ],
    "rewards": [
     [
      290333,
@@ -141033,6 +141093,9 @@
      13755,
      10
     ]
+   ],
+   "requires": [
+    91488
    ],
    "rewards": [
     [
@@ -141076,6 +141139,9 @@
      238507,
      1
     ]
+   ],
+   "requires": [
+    91610
    ],
    "side": 2,
    "starts": [
@@ -145457,13 +145523,26 @@
    "zone": 16593
   },
   "9266": {
-   "level": 0,
+   "level": 60,
    "min_level": 40,
+   "objectives": [
+    [
+     "item",
+     14047,
+     40
+    ],
+    [
+     "item",
+     3857,
+     4
+    ]
+   ],
    "repeatable": true,
    "starts": [
     "n16416"
    ],
-   "title": "Making Amends"
+   "title": "Making Amends",
+   "zone": 33
   },
   "9267": {
    "level": 0,
@@ -154728,6 +154807,9 @@
    "zone": 16941
   },
   "94346": {
+   "ends": [
+    "n257743"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
@@ -154749,6 +154831,9 @@
    "zone": 16941
   },
   "94347": {
+   "ends": [
+    "n11536"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
@@ -154812,6 +154897,9 @@
    "zone": 16941
   },
   "94350": {
+   "ends": [
+    "n262016"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
@@ -155022,6 +155110,9 @@
    "zone": 16941
   },
   "94360": {
+   "ends": [
+    "n262044"
+   ],
    "level": 60,
    "min_level": 1,
    "objectives": [
@@ -165388,7 +165479,6 @@
    "ends": [
     "n227853"
    ],
-   "ends_told": true,
    "instances": [
     289,
     329
@@ -165673,7 +165763,6 @@
    "ends": [
     "n259057"
    ],
-   "ends_told": true,
    "level": 43,
    "min_level": 38,
    "side": 1,
@@ -168189,6 +168278,9 @@
    "zone": 16620
   },
   "96773": {
+   "ends": [
+    "n20735"
+   ],
    "instances": [
     129
    ],
@@ -169042,9 +169134,10 @@
    "zone": 16606
   },
   "96919": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
-   "title": "Field of Honor: Week 8"
+   "title": "Field of Honor: Week 8",
+   "zone": 1741
   },
   "96920": {
    "level": 0,
@@ -170493,6 +170586,9 @@
    "zone": 616
   },
   "97130": {
+   "ends": [
+    "n31439"
+   ],
    "instances": [
     2970
    ],
@@ -173801,7 +173897,6 @@
    "ends": [
     "n3365"
    ],
-   "ends_told": true,
    "level": 6,
    "min_level": 4,
    "requires": [
@@ -176194,7 +176289,6 @@
    "ends": [
     "n271167"
    ],
-   "ends_told": true,
    "level": 42,
    "min_level": 36,
    "money": 5500,
@@ -179024,21 +179118,11 @@
    "zone": 616
   },
   "98981": {
-   "choices": [
-    [
-     280882,
-     1
-    ],
-    [
-     280909,
-     1
-    ],
-    [
-     280903,
-     1
-    ]
+   "ends": [
+    "n268044"
    ],
-   "level": 0,
+   "ends_told": true,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179061,7 +179145,8 @@
    "starts": [
     "n268044"
    ],
-   "title": "The Weight of the World (Harbinger)"
+   "title": "The Weight of the World",
+   "zone": 616
   },
   "98983": {
    "category": 366,
@@ -179137,6 +179222,9 @@
     "n268044"
    ],
    "ends_told": true,
+   "instances": [
+    2981
+   ],
    "level": 60,
    "min_level": 60,
    "objectives": [
@@ -179164,7 +179252,7 @@
    "zone": 616
   },
   "99008": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179182,7 +179270,8 @@
    "starts": [
     "n268044"
    ],
-   "title": "Blood Pact (Warden)"
+   "title": "Blood Pact",
+   "zone": 616
   },
   "99010": {
    "level": 0,
@@ -179206,7 +179295,7 @@
    "title": "Blood Pact (Sentinel)"
   },
   "99015": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179224,10 +179313,15 @@
    "starts": [
     "n268044"
    ],
-   "title": "Blood Pact (Harbinger)"
+   "title": "Blood Pact",
+   "zone": 616
   },
   "99019": {
-   "level": 0,
+   "ends": [
+    "n268044"
+   ],
+   "ends_told": true,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179250,10 +179344,15 @@
    "starts": [
     "n268044"
    ],
-   "title": "Heart of Flesh, Heart of Stone (Harbinger)"
+   "title": "Heart of Flesh, Heart of Stone",
+   "zone": 616
   },
   "99020": {
-   "level": 0,
+   "ends": [
+    "n268044"
+   ],
+   "ends_told": true,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179276,7 +179375,8 @@
    "starts": [
     "n268044"
    ],
-   "title": "Heart of Flesh, Heart of Stone (Warden)"
+   "title": "Heart of Flesh, Heart of Stone",
+   "zone": 616
   },
   "99025": {
    "level": 0,
@@ -179305,7 +179405,7 @@
    "title": "Heart of Flesh, Heart of Stone (Sentinel)"
   },
   "99027": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179323,7 +179423,8 @@
    "starts": [
     "n268044"
    ],
-   "title": "A Kingly Tribute (Harbinger)"
+   "title": "A Kingly Tribute",
+   "zone": 616
   },
   "99030": {
    "level": 0,
@@ -179347,7 +179448,7 @@
    "title": "A Kingly Tribute (Sentinel)"
   },
   "99033": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179365,11 +179466,11 @@
    "starts": [
     "n268044"
    ],
-   "title": "A Kingly Tribute (Warden)"
+   "title": "A Kingly Tribute",
+   "zone": 616
   },
   "99036": {
-   "classes": 1,
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179389,16 +179490,11 @@
     ]
    ],
    "repeatable": true,
-   "rewards": [
-    [
-     280906,
-     1
-    ]
-   ],
    "starts": [
     "n268044"
    ],
-   "title": "The Path of Frost (Harbinger)"
+   "title": "The Path of Frost",
+   "zone": 616
   },
   "99039": {
    "level": 60,
@@ -179428,7 +179524,7 @@
    "zone": 616
   },
   "99042": {
-   "level": 0,
+   "level": 60,
    "min_level": 60,
    "objectives": [
     [
@@ -179451,7 +179547,8 @@
    "starts": [
     "n268044"
    ],
-   "title": "The Path of Frost (Warden)"
+   "title": "The Path of Frost",
+   "zone": 616
   },
   "99046": {
    "ends": [
@@ -180607,6 +180704,9 @@
    "zone": 1637
   },
   "99205": {
+   "ends": [
+    "n4730"
+   ],
    "level": 60,
    "min_level": 60,
    "races": [
@@ -180863,6 +180963,9 @@
      18766,
      1
     ]
+   ],
+   "ends": [
+    "n4730"
    ],
    "level": 60,
    "min_level": 60,
@@ -182114,6 +182217,21 @@
     "zhTW": "剃刀沼澤"
    },
    "parent": 17
+  },
+  "1741": {
+   "name": "Gurubashi Arena",
+   "names": {
+    "deDE": "Die Arena der Gurubashi",
+    "esES": "Arena Gurubashi",
+    "esMX": "Arena Gurubashi",
+    "frFR": "Arène des Gurubashi",
+    "koKR": "구루바시 투기장",
+    "ptBR": "Arena de Gurubashi",
+    "ruRU": "Арена Гурубаши",
+    "zhCN": "古拉巴什竞技场",
+    "zhTW": "古拉巴什競技場"
+   },
+   "parent": 33
   },
   "1769": {
    "name": "Timbermaw Hold",
