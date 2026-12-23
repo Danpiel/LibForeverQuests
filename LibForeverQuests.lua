@@ -21,14 +21,14 @@ records they return. The records are the library's own tables: read them, don't 
 What reputation a quest gives is in LibForeverFactions, how a quest's items drop in LibForeverLoot.
 ]]
 
-local MAJOR, MINOR = "LibForeverQuests-1.0", 2026122302
+local MAJOR, MINOR = "LibForeverQuests-1.0", 2026122303
 assert(LibStub, MAJOR .. " needs LibStub")
 local lib = LibStub:NewLibrary(MAJOR, MINOR)
 if not lib then
 	return
 end
 
-lib.version = "2026.12.23.2"
+lib.version = "2026.12.23.3"
 
 -- The data files lib.xml loads after this one fill these tables, but only while this copy is
 -- loading, which Loaded.lua ends: an older copy, or the same one, embedded in another addon and
