@@ -15133,6 +15133,26 @@
    "name": "Spiked Collar",
    "quality": 1
   },
+  "280913": {
+   "name": "Handguards of Conviction",
+   "quality": 4
+  },
+  "280920": {
+   "name": "Gloves of Conviction",
+   "quality": 4
+  },
+  "280925": {
+   "name": "Justice Gauntlets",
+   "quality": 4
+  },
+  "280931": {
+   "name": "Justice Gloves",
+   "quality": 4
+  },
+  "280938": {
+   "name": "Justice Handguards",
+   "quality": 4
+  },
   "280943": {
    "name": "Tome of Tremayne Family Blacksmithing Techniques",
    "quality": 1
@@ -142334,7 +142354,8 @@
   },
   "91907": {
    "ends": [
-    "n256390"
+    "n256390",
+    "n256386"
    ],
    "level": 60,
    "objectives": [
@@ -142345,9 +142366,9 @@
     ]
    ],
    "repeatable": true,
-   "side": 1,
    "starts": [
-    "n256390"
+    "n256390",
+    "n256386"
    ],
    "title": "A Sealed Crate"
   },
@@ -166808,11 +166829,42 @@
    "ends_told": true,
    "level": 60,
    "min_level": 60,
-   "side": 2,
    "starts": [
     "n255151"
    ],
    "title": "Skill Issue",
+   "zone": 616
+  },
+  "96366": {
+   "ends": [
+    "n264797"
+   ],
+   "ends_told": true,
+   "level": 60,
+   "min_level": 60,
+   "objectives": [
+    [
+     "npc",
+     264839,
+     1
+    ]
+   ],
+   "requires": [
+    96344
+   ],
+   "rewards": [
+    [
+     274020,
+     1
+    ]
+   ],
+   "spells": [
+    1293184
+   ],
+   "starts": [
+    "n264797"
+   ],
+   "title": "Honorable Mentions",
    "zone": 616
   },
   "96369": {
@@ -167223,7 +167275,6 @@
   "96404": {
    "level": 60,
    "min_level": 60,
-   "side": 2,
    "starts": [
     "n264797"
    ],
@@ -179282,6 +179333,28 @@
    "zone": 616
   },
   "99010": {
+   "choices": [
+    [
+     280920,
+     1
+    ],
+    [
+     280913,
+     1
+    ],
+    [
+     280925,
+     1
+    ],
+    [
+     280931,
+     1
+    ],
+    [
+     280938,
+     1
+    ]
+   ],
    "level": 0,
    "min_level": 60,
    "objectives": [
