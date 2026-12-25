@@ -13873,6 +13873,10 @@
    "name": "Forgotten Loa Idol",
    "quality": 1
   },
+  "277136": {
+   "name": "Brooch of the Wardens",
+   "quality": 2
+  },
   "277140": {
    "name": "An'she's Radiance",
    "quality": 1
@@ -16816,6 +16820,10 @@
   "3465": {
    "name": "Exploding Shot",
    "quality": 2
+  },
+  "3466": {
+   "name": "Strong Flux",
+   "quality": 1
   },
   "3468": {
    "name": "Renferrel's Findings",
@@ -27022,7 +27030,7 @@
    "name": "Warmaster Laggrond",
    "place": [
     1416,
-    0.6223,
+    0.6225,
     0.5905
    ]
   },
@@ -27975,16 +27983,16 @@
    "name": "Horde Warbringer",
    "place": [
     1416,
-    0.6309,
-    0.5986
+    0.6306,
+    0.5988
    ]
   },
   "15351": {
    "name": "Alliance Brigadier General",
    "place": [
-    1416,
-    0.3932,
-    0.8247
+    1417,
+    0.4575,
+    0.4582
    ]
   },
   "1536": {
@@ -33948,7 +33956,7 @@
    "place": [
     1452,
     0.5293,
-    0.4036
+    0.4037
    ]
   },
   "266881": {
@@ -34535,7 +34543,7 @@
    "name": "Dorgaron",
    "place": [
     1418,
-    0.5452,
+    0.5454,
     0.128
    ]
   },
@@ -35316,7 +35324,7 @@
    "name": "Rigglefuzz",
    "place": [
     1418,
-    0.4236,
+    0.4235,
     0.5297
    ]
   },
@@ -35340,8 +35348,8 @@
    "name": "Sigrun Ironhew",
    "place": [
     1418,
-    0.5383,
-    0.4344
+    0.5386,
+    0.4346
    ]
   },
   "288": {
@@ -35372,8 +35380,8 @@
    "name": "Stonevault Bonesnapper",
    "place": [
     1418,
-    0.509,
-    0.6992
+    0.5116,
+    0.6941
    ]
   },
   "29049": {
@@ -35388,8 +35396,8 @@
    "name": "Hammertoe Grez",
    "place": [
     1418,
-    0.3771,
-    0.1098
+    0.3773,
+    0.109
    ]
   },
   "2910": {
@@ -35516,8 +35524,8 @@
    "name": "Murdaloc",
    "place": [
     1418,
-    0.509,
-    0.6802
+    0.5127,
+    0.6726
    ]
   },
   "2947": {
@@ -37029,8 +37037,8 @@
    "name": "Dungar Longdrink",
    "place": [
     1453,
-    0.7128,
-    0.725
+    0.7132,
+    0.7251
    ]
   },
   "3521": {
@@ -40261,6 +40269,14 @@
     0.5924
    ]
   },
+  "5939": {
+   "name": "Vira Younghoof",
+   "place": [
+    1412,
+    0.4605,
+    0.6392
+   ]
+  },
   "5941": {
    "name": "Lau'Tiki",
    "place": [
@@ -41675,15 +41691,15 @@
    "name": "Winterfall Ursa",
    "place": [
     1452,
-    0.6748,
-    0.3774
+    0.6719,
+    0.378
    ]
   },
   "7439": {
    "name": "Winterfall Shaman",
    "place": [
     1452,
-    0.675,
+    0.6752,
     0.3698
    ]
   },
@@ -41691,8 +41707,8 @@
    "name": "Winterfall Den Watcher",
    "place": [
     1452,
-    0.6681,
-    0.3561
+    0.6655,
+    0.3546
    ]
   },
   "7441": {
@@ -44791,13 +44807,23 @@
    "name": "Scattered Crate"
   },
   "2868": {
-   "name": "Crumpled Map"
+   "name": "Crumpled Map",
+   "place": [
+    1418,
+    0.5309,
+    0.3382
+   ]
   },
   "287": {
    "name": "Bookie Herod's Records"
   },
   "2875": {
-   "name": "Battered Dwarven Skeleton"
+   "name": "Battered Dwarven Skeleton",
+   "place": [
+    1418,
+    0.5095,
+    0.6234
+   ]
   },
   "288": {
    "name": "Bookie Herod's Strongbox"
@@ -45370,7 +45396,12 @@
    "name": "Lost Shipping Crate"
   },
   "656815": {
-   "name": "Old Wardrobe"
+   "name": "Old Wardrobe",
+   "place": [
+    2482,
+    0.3327,
+    0.4101
+   ]
   },
   "658115": {
    "name": "Lost Shipping Crate"
@@ -111844,7 +111875,6 @@
    "ends": [
     "n1344"
    ],
-   "ends_told": true,
    "kind": "dungeon",
    "level": 38,
    "min_level": 30,
@@ -112974,6 +113004,9 @@
    "zone": 2597
   },
   "7166": {
+   "ends": [
+    "n13840"
+   ],
    "level": 60,
    "min_level": 51,
    "objectives": [
@@ -113001,6 +113034,9 @@
    "zone": 2597
   },
   "7167": {
+   "ends": [
+    "n13840"
+   ],
    "level": 60,
    "min_level": 51,
    "objectives": [
@@ -113291,7 +113327,6 @@
    "ends": [
     "n2910"
    ],
-   "ends_told": true,
    "level": 35,
    "min_level": 35,
    "side": 1,
@@ -113345,7 +113380,6 @@
    "ends": [
     "n2909"
    ],
-   "ends_told": true,
    "kind": "dungeon",
    "level": 35,
    "min_level": 35,
@@ -114031,6 +114065,9 @@
    "zone": 3
   },
   "738": {
+   "ends": [
+    "o2875"
+   ],
    "leads_in": [
     707
    ],
@@ -114125,7 +114162,6 @@
    "ends": [
     "n1344"
    ],
-   "ends_told": true,
    "level": 42,
    "min_level": 30,
    "objectives": [
@@ -145627,13 +145663,26 @@
    "zone": 33
   },
   "9267": {
-   "level": 0,
-   "min_level": 10,
+   "level": 60,
+   "min_level": 15,
+   "objectives": [
+    [
+     "item",
+     2589,
+     40
+    ],
+    [
+     "item",
+     3371,
+     4
+    ]
+   ],
    "repeatable": true,
    "starts": [
     "n16418"
    ],
-   "title": "Mending Old Wounds"
+   "title": "Mending Old Wounds",
+   "zone": 17
   },
   "92679": {
    "ends": [
@@ -145661,13 +145710,26 @@
    "zone": 16593
   },
   "9268": {
-   "level": 0,
+   "level": 60,
    "min_level": 40,
+   "objectives": [
+    [
+     "item",
+     4338,
+     40
+    ],
+    [
+     "item",
+     3466,
+     4
+    ]
+   ],
    "repeatable": true,
    "starts": [
     "n16417"
    ],
-   "title": "War at Sea"
+   "title": "War at Sea",
+   "zone": 440
   },
   "92682": {
    "ends": [
@@ -166495,7 +166557,6 @@
    "ends": [
     "n268606"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 60,
    "money": 24300,
@@ -170040,6 +170101,9 @@
    "zone": 148
   },
   "97000": {
+   "ends": [
+    "o656815"
+   ],
    "level": 57,
    "min_level": 54,
    "side": 2,
@@ -171835,6 +171899,26 @@
    "title": "Wrongly Blamed, Justly Corrected",
    "xp": 2300,
    "zone": 17
+  },
+  "97252": {
+   "ends": [
+    "n268606"
+   ],
+   "level": 60,
+   "min_level": 60,
+   "money": 9000,
+   "rewards": [
+    [
+     277136,
+     1
+    ]
+   ],
+   "starts": [
+    "n268606"
+   ],
+   "title": "Secret of the Barrow Deeps",
+   "xp": 6600,
+   "zone": 618
   },
   "97253": {
    "ends": [
@@ -173648,7 +173732,6 @@
    "ends": [
     "n269577"
    ],
-   "ends_told": true,
    "level": 40,
    "min_level": 35,
    "money": 2500,
@@ -174408,6 +174491,9 @@
   },
   "97931": {
    "category": 666,
+   "ends": [
+    "n5939"
+   ],
    "level": 6,
    "min_level": 4,
    "requires": [
@@ -178589,6 +178675,7 @@
      3
     ]
    ],
+   "repeatable": true,
    "side": 2,
    "starts": [
     "n15350"
@@ -178626,6 +178713,7 @@
      3
     ]
    ],
+   "repeatable": true,
    "side": 2,
    "starts": [
     "n15350"
@@ -178656,6 +178744,7 @@
   "98892": {
    "level": 0,
    "min_level": 50,
+   "repeatable": true,
    "side": 2,
    "starts": [
     "n15350"
@@ -178685,6 +178774,7 @@
   "98894": {
    "level": 0,
    "min_level": 60,
+   "repeatable": true,
    "side": 2,
    "starts": [
     "n15350"
@@ -178799,6 +178889,7 @@
      3
     ]
    ],
+   "repeatable": true,
    "side": 1,
    "starts": [
     "n15351"
@@ -178837,6 +178928,7 @@
      3
     ]
    ],
+   "repeatable": true,
    "side": 1,
    "starts": [
     "n15351"
@@ -180344,6 +180436,9 @@
      286210,
      1
     ]
+   ],
+   "starts": [
+    "o694801"
    ],
    "title": "A Winter Veil Gift"
   },

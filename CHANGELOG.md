@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.25.2
+
+- New quests: 1.
+  - Secret of the Barrow Deeps (97252)
+- Who gives or takes a quest changed: 12 quests.
+- What a quest asks for changed: 2 quests.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7763 item references, 5900 items, 704 map references, 2490 places, 5317 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.25
 
 - Who gives or takes a quest changed: 1 quest.
