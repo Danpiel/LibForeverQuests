@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.26.2
+
+- New quests: 3.
+  - Enchanted Thorium Platemail: Volume I (7649)
+  - Enchanted Thorium Platemail: Volume II (7650)
+  - Enchanted Thorium Platemail: Volume III (7651)
+- Who gives or takes a quest changed: 10 quests.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7773 item references, 5907 items, 707 map references, 2497 places, 5321 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.26
 
 - New quests: 1.
