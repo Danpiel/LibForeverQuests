@@ -26177,7 +26177,12 @@
    ]
   },
   "12339": {
-   "name": "Demetria"
+   "name": "Demetria",
+   "place": [
+    1423,
+    0.3813,
+    0.2465
+   ]
   },
   "1234": {
    "name": "Hogral Bakkan",
@@ -38460,8 +38465,8 @@
    "name": "Kaal Soulreaper",
    "place": [
     1458,
-    0.86,
-    0.156
+    0.8589,
+    0.1569
    ]
   },
   "4567": {
@@ -40002,7 +40007,12 @@
    ]
   },
   "5753": {
-   "name": "Martha Strain"
+   "name": "Martha Strain",
+   "place": [
+    1458,
+    0.8552,
+    0.1571
+   ]
   },
   "5755": {
    "instance": 43,
@@ -42914,7 +42924,12 @@
    "name": "Plaguehound Runt"
   },
   "8597": {
-   "name": "Plaguehound"
+   "name": "Plaguehound",
+   "place": [
+    1423,
+    0.6503,
+    0.6488
+   ]
   },
   "8598": {
    "name": "Frenzied Plaguehound",
@@ -105641,7 +105656,6 @@
    "ends": [
     "n11878"
    ],
-   "ends_told": true,
    "kind": "group",
    "level": 60,
    "min_level": 56,
@@ -164164,6 +164178,9 @@
   "95884": {
    "ends": [
     "o645153"
+   ],
+   "instances": [
+    2999
    ],
    "level": 23,
    "min_level": 20,
