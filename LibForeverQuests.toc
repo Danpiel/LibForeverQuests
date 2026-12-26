@@ -12,7 +12,7 @@
 ## Notes-zhCN: 为其他插件提供 WoW Forever 的任务：接取与交付对象、前置任务、目标与奖励
 ## Notes-zhTW: 為其他插件提供 WoW Forever 的任務：接取與交付對象、前置任務、目標與獎勵
 ## Author: Danpiel
-## Version: 2026.12.25.2
+## Version: 2026.12.26
 ## X-License: MIT
 ## X-Category: Library
 ## X-Website: https://github.com/Danpiel/LibForeverQuests

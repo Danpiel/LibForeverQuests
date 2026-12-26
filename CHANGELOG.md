@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.26
+
+- New quests: 1.
+  - A Gently Shaken Gift (8788)
+- Who gives or takes a quest changed: 13 quests.
+- The quests before a quest changed: 1 quest.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7764 item references, 5901 items, 704 map references, 2497 places, 5318 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.25.2
 
 - New quests: 1.

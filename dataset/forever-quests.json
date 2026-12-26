@@ -7637,6 +7637,10 @@
    "name": "Gently Shaken Gift",
    "quality": 1
   },
+  "21271": {
+   "name": "DEPRECATED ITEM",
+   "quality": 1
+  },
   "212748": {
    "name": "Tattered Note",
    "quality": 2
@@ -31737,8 +31741,8 @@
    "name": "Veteran of the Third War",
    "place": [
     1433,
-    0.304,
-    0.568
+    0.3051,
+    0.5694
    ]
   },
   "255373": {
@@ -44590,6 +44594,46 @@
     0.6712
    ]
   },
+  "180743": {
+   "name": "Carefully Wrapped Present",
+   "place": [
+    1454,
+    0.5231,
+    0.6863
+   ]
+  },
+  "180746": {
+   "name": "Gently Shaken Gift",
+   "place": [
+    1454,
+    0.5212,
+    0.6905
+   ]
+  },
+  "180747": {
+   "name": "Gaily Wrapped Present",
+   "place": [
+    1454,
+    0.5222,
+    0.6931
+   ]
+  },
+  "180748": {
+   "name": "Ticking Present",
+   "place": [
+    1454,
+    0.5212,
+    0.6905
+   ]
+  },
+  "180793": {
+   "name": "Festive Gift",
+   "place": [
+    1454,
+    0.5212,
+    0.6905
+   ]
+  },
   "19024": {
    "name": "Hidden Shrine"
   },
@@ -45361,6 +45405,14 @@
     0.4649
    ]
   },
+  "654126": {
+   "name": "Weathered Anchor",
+   "place": [
+    1433,
+    0.3044,
+    0.567
+   ]
+  },
   "654150": {
    "name": "Broken Fishing Basket"
   },
@@ -45511,6 +45563,14 @@
   },
   "6908": {
    "name": "Yellow Raptor Nest"
+  },
+  "694801": {
+   "name": "Winter Veil Gift",
+   "place": [
+    1454,
+    0.5232,
+    0.6907
+   ]
   },
   "707245": {
    "name": "Wanted",
@@ -64085,9 +64145,6 @@
    "classes": 8,
    "level": 16,
    "min_level": 16,
-   "requires": [
-    2241
-   ],
    "side": 1,
    "starts": [
     "n3599"
@@ -111198,6 +111255,9 @@
   },
   "6963": {
    "category": 22,
+   "ends": [
+    "n13636"
+   ],
    "level": 60,
    "min_level": 30,
    "side": 2,
@@ -111336,7 +111396,6 @@
    "ends": [
     "n13418"
    ],
-   "ends_told": true,
    "kind": "group",
    "level": 60,
    "min_level": 30,
@@ -111362,7 +111421,6 @@
    "ends": [
     "n13445"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 30,
    "requires": [
@@ -135603,6 +135661,9 @@
   },
   "8744": {
    "category": 22,
+   "ends": [
+    "o180743"
+   ],
    "level": 1,
    "min_level": 1,
    "rewards": [
@@ -135872,6 +135933,9 @@
   },
   "8767": {
    "category": 22,
+   "ends": [
+    "o180746"
+   ],
    "level": 1,
    "min_level": 1,
    "rewards": [
@@ -135887,6 +135951,9 @@
   },
   "8768": {
    "category": 22,
+   "ends": [
+    "o180747"
+   ],
    "level": 20,
    "min_level": 20,
    "rewards": [
@@ -135902,6 +135969,9 @@
   },
   "8769": {
    "category": 22,
+   "ends": [
+    "o180748"
+   ],
    "level": 40,
    "min_level": 40,
    "rewards": [
@@ -136161,6 +136231,20 @@
    ],
    "title": "Armor Kits for the Field (H)"
   },
+  "8788": {
+   "classes": 1488,
+   "level": 0,
+   "rewards": [
+    [
+     21271,
+     1
+    ]
+   ],
+   "starts": [
+    "o180746"
+   ],
+   "title": "A Gently Shaken Gift"
+  },
   "879": {
    "ends": [
     "n3430"
@@ -136316,6 +136400,9 @@
   },
   "8803": {
    "category": 22,
+   "ends": [
+    "o180793"
+   ],
    "level": 10,
    "min_level": 10,
    "rewards": [
@@ -149582,6 +149669,9 @@
    "zone": 141
   },
   "93510": {
+   "ends": [
+    "o654126"
+   ],
    "level": 58,
    "min_level": 54,
    "objectives": [
@@ -170118,7 +170208,6 @@
    "ends": [
     "n4604"
    ],
-   "ends_told": true,
    "level": 57,
    "min_level": 54,
    "money": 15750,
@@ -170227,7 +170316,6 @@
    "ends": [
     "n10781"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 54,
    "objectives": [
@@ -170263,7 +170351,6 @@
    "ends": [
     "n4604"
    ],
-   "ends_told": true,
    "level": 57,
    "min_level": 54,
    "objectives": [
@@ -180429,6 +180516,9 @@
   },
   "99145": {
    "category": 22,
+   "ends": [
+    "o694801"
+   ],
    "level": 1,
    "min_level": 1,
    "rewards": [
