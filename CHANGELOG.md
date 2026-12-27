@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.27.3
+
+- New quests: 1.
+  - Your Aim is Always True (96415)
+- Who gives or takes a quest changed: 2 quests.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7773 item references, 5907 items, 708 map references, 2503 places, 5322 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.27.2
 
 - Who gives or takes a quest changed: 11 quests.

@@ -39988,8 +39988,8 @@
    "name": "Godrick Farsan",
    "place": [
     1458,
-    0.85,
-    0.148
+    0.8509,
+    0.15
    ]
   },
   "5694": {
@@ -40703,8 +40703,8 @@
    "name": "Doan Karhan",
    "place": [
     1413,
-    0.492,
-    0.572
+    0.4928,
+    0.5723
    ]
   },
   "6251": {
@@ -55156,7 +55156,6 @@
    "ends": [
     "n5693"
    ],
-   "ends_told": true,
    "level": 20,
    "min_level": 20,
    "side": 2,
@@ -118927,6 +118926,9 @@
   },
   "78127": {
    "category": 284,
+   "ends": [
+    "n211022"
+   ],
    "level": 20,
    "min_level": 1,
    "money": 125,
@@ -118936,6 +118938,10 @@
      209844,
      1
     ]
+   ],
+   "side": 2,
+   "starts": [
+    "n211022"
    ],
    "title": "The Dalaran Digest",
    "xp": 160
@@ -167659,6 +167665,18 @@
     "n264797"
    ],
    "title": "Choice Ammunition",
+   "zone": 616
+  },
+  "96415": {
+   "level": 60,
+   "min_level": 60,
+   "requires": [
+    96414
+   ],
+   "starts": [
+    "n264797"
+   ],
+   "title": "Your Aim is Always True",
    "zone": 616
   },
   "96422": {
