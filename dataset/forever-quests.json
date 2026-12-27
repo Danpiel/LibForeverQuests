@@ -25040,8 +25040,8 @@
    "name": "Darrowshire Spirit",
    "place": [
     1423,
-    0.5754,
-    0.3183
+    0.5737,
+    0.3192
    ]
   },
   "11066": {
@@ -26847,8 +26847,8 @@
    "name": "Great-father Winter",
    "place": [
     1454,
-    0.5271,
-    0.691
+    0.5262,
+    0.6925
    ]
   },
   "1345": {
@@ -29548,7 +29548,7 @@
    "place": [
     1434,
     0.2848,
-    0.7584
+    0.7585
    ]
   },
   "228216": {
@@ -34933,7 +34933,7 @@
    "place": [
     1458,
     0.6992,
-    0.4683
+    0.4687
    ]
   },
   "272633": {
@@ -35818,7 +35818,12 @@
    ]
   },
   "3039": {
-   "name": "Holt Thunderhorn"
+   "name": "Holt Thunderhorn",
+   "place": [
+    1456,
+    0.5739,
+    0.8927
+   ]
   },
   "3041": {
    "name": "Torm Ragetotem"
@@ -36798,8 +36803,8 @@
    "name": "Kirge Sternhorn",
    "place": [
     1413,
-    0.448,
-    0.586
+    0.4486,
+    0.5865
    ]
   },
   "3419": {
@@ -37442,7 +37447,7 @@
    "place": [
     1453,
     0.4958,
-    0.4473
+    0.4477
    ]
   },
   "377": {
@@ -39631,8 +39636,8 @@
    "name": "Brother Joshua",
    "place": [
     1453,
-    0.4964,
-    0.4509
+    0.496,
+    0.4513
    ]
   },
   "5490": {
@@ -39956,7 +39961,12 @@
    ]
   },
   "5677": {
-   "name": "Summoned Succubus"
+   "name": "Summoned Succubus",
+   "place": [
+    1454,
+    0.4936,
+    0.5021
+   ]
   },
   "5683": {
    "name": "Corma Villard",
@@ -40279,8 +40289,8 @@
    "name": "Grunt Dogran",
    "place": [
     1413,
-    0.432,
-    0.478
+    0.4333,
+    0.4792
    ]
   },
   "5909": {
@@ -42940,7 +42950,12 @@
    ]
   },
   "8600": {
-   "name": "Plaguebat"
+   "name": "Plaguebat",
+   "place": [
+    1423,
+    0.3358,
+    0.5591
+   ]
   },
   "8601": {
    "name": "Noxious Plaguebat",
@@ -42954,8 +42969,8 @@
    "name": "Monstrous Plaguebat",
    "place": [
     1423,
-    0.5548,
-    0.2883
+    0.5621,
+    0.2747
    ]
   },
   "8612": {
@@ -44637,40 +44652,40 @@
    "name": "Carefully Wrapped Present",
    "place": [
     1454,
-    0.5231,
-    0.6863
+    0.5223,
+    0.6881
    ]
   },
   "180746": {
    "name": "Gently Shaken Gift",
    "place": [
     1454,
-    0.5212,
-    0.6905
+    0.5191,
+    0.693
    ]
   },
   "180747": {
    "name": "Gaily Wrapped Present",
    "place": [
     1454,
-    0.5205,
-    0.6932
+    0.522,
+    0.6977
    ]
   },
   "180748": {
    "name": "Ticking Present",
    "place": [
     1454,
-    0.5212,
-    0.6905
+    0.521,
+    0.6886
    ]
   },
   "180793": {
    "name": "Festive Gift",
    "place": [
     1454,
-    0.5212,
-    0.6905
+    0.5223,
+    0.6881
    ]
   },
   "19024": {
@@ -45607,8 +45622,8 @@
    "name": "Winter Veil Gift",
    "place": [
     1454,
-    0.5232,
-    0.6907
+    0.524,
+    0.697
    ]
   },
   "707245": {
@@ -56074,7 +56089,6 @@
    "ends": [
     "n5911"
    ],
-   "ends_told": true,
    "level": 20,
    "min_level": 20,
    "objectives": [
@@ -56100,7 +56114,6 @@
    "ends": [
     "n5875"
    ],
-   "ends_told": true,
    "level": 20,
    "min_level": 20,
    "objectives": [
@@ -56126,7 +56139,6 @@
    "ends": [
     "n5875"
    ],
-   "ends_told": true,
    "level": 20,
    "min_level": 20,
    "objectives": [
@@ -56181,6 +56193,9 @@
   "1515": {
    "category": 61,
    "classes": 256,
+   "ends": [
+    "n5908"
+   ],
    "level": 20,
    "min_level": 20,
    "objectives": [
@@ -104111,7 +104126,6 @@
    "ends": [
     "n3065"
    ],
-   "ends_told": true,
    "leads_in": [
     6065,
     6066,
@@ -104690,7 +104704,6 @@
    "ends": [
     "n3065"
    ],
-   "ends_told": true,
    "level": 10,
    "min_level": 10,
    "objectives": [
@@ -104719,7 +104732,6 @@
    "ends": [
     "n3065"
    ],
-   "ends_told": true,
    "level": 10,
    "min_level": 10,
    "objectives": [
@@ -104753,7 +104765,6 @@
    "ends": [
     "n3039"
    ],
-   "ends_told": true,
    "level": 10,
    "min_level": 10,
    "races": [
@@ -115860,6 +115871,9 @@
    "zone": 220
   },
   "758": {
+   "ends": [
+    "n2948"
+   ],
    "level": 8,
    "min_level": 4,
    "objectives": [
@@ -131774,6 +131788,9 @@
    "zone": 17
   },
   "8430": {
+   "ends": [
+    "n15350"
+   ],
    "kind": "pvp",
    "level": 60,
    "min_level": 60,
@@ -131981,6 +131998,9 @@
    "zone": 3277
   },
   "8435": {
+   "ends": [
+    "n15350"
+   ],
    "kind": "pvp",
    "level": 60,
    "min_level": 60,
