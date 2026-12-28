@@ -15177,12 +15177,24 @@
    "name": "Justice Gauntlets",
    "quality": 4
   },
+  "280928": {
+   "name": "Justice Breastplate",
+   "quality": 4
+  },
   "280931": {
    "name": "Justice Gloves",
    "quality": 4
   },
+  "280934": {
+   "name": "Justice Tunic",
+   "quality": 4
+  },
   "280938": {
    "name": "Justice Handguards",
+   "quality": 4
+  },
+  "280941": {
+   "name": "Justice Chestguard",
    "quality": 4
   },
   "280943": {
@@ -166814,7 +166826,6 @@
    "requires": [
     96265
    ],
-   "side": 1,
    "starts": [
     "n268606"
    ],
@@ -172150,6 +172161,9 @@
    "level": 60,
    "min_level": 60,
    "money": 9000,
+   "requires": [
+    96266
+   ],
    "rewards": [
     [
      277136,
@@ -179865,6 +179879,21 @@
    "zone": 616
   },
   "99025": {
+   "choices": [
+    [
+     280928,
+     1
+    ],
+    [
+     280941,
+     1
+    ],
+    [
+     280934,
+     1
+    ]
+   ],
+   "classes": 2,
    "level": 0,
    "min_level": 60,
    "objectives": [

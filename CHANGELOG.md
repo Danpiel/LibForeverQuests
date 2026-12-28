@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.28
+
+- The quests before a quest changed: 1 quest.
+- What a quest gives changed: 1 quest.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7776 item references, 5910 items, 708 map references, 2503 places, 5322 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.27.3
 
 - New quests: 1.
