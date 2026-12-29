@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.29.2
+
+- Who gives or takes a quest changed: 10 quests.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 27 categories, 7775 item references, 5909 items, 708 map references, 2511 places, 5320 quests, 400 race references, 283 spell references, 117 zones; everything matches.
+
 ## 2026.12.29
 
 - Who gives or takes a quest changed: 1 quest.
