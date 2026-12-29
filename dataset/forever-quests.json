@@ -1813,6 +1813,10 @@
    "name": "Scroll of Stamina",
    "quality": 1
   },
+  "11804": {
+   "name": "Spraggle's Canteen",
+   "quality": 1
+  },
   "11818": {
    "name": "Grimesilt Outhouse Key",
    "quality": 1
@@ -24149,8 +24153,8 @@
    "name": "Ug'thok",
    "place": [
     1454,
-    0.8065,
-    0.2375
+    0.8061,
+    0.2354
    ]
   },
   "10267": {
@@ -86542,6 +86546,13 @@
    ],
    "level": 55,
    "min_level": 50,
+   "objectives": [
+    [
+     "item",
+     11804,
+     1
+    ]
+   ],
    "requires": [
     4492
    ],
@@ -119116,6 +119127,10 @@
      209851,
      1
     ]
+   ],
+   "side": 2,
+   "starts": [
+    "n211022"
    ],
    "title": "Fury of the Land",
    "xp": 160

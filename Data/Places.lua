@@ -1595,7 +1595,7 @@ lib.npcs = {
 	[10220] = { "Halycon" },
 	[10257] = { "Bijou" },
 	[10260] = { "Kibler", 1428, 0.6589, 0.2203 },
-	[10266] = { "Ug'thok", 1454, 0.8065, 0.2375 },
+	[10266] = { "Ug'thok", 1454, 0.8061, 0.2354 },
 	[10267] = { "Tinkee Steamboil", 1428, 0.6532, 0.2412 },
 	[10276] = { "Rotgath Stonebeard", 1455, 0.512, 0.424 },
 	[10299] = { "Scarshield Infiltrator", instance = 229 },
