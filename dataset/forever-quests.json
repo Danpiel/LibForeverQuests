@@ -13749,6 +13749,14 @@
    "name": "Plaguecrusher Greaves",
    "quality": 2
   },
+  "276502": {
+   "name": "Darkspear Battle Tabard",
+   "quality": 1
+  },
+  "276504": {
+   "name": "Theramore Battle Tabard",
+   "quality": 1
+  },
   "276614": {
    "name": "Zayus's Exorcism Censer",
    "quality": 1
@@ -34312,8 +34320,8 @@
    "name": "Loren Ravenlock",
    "place": [
     2482,
-    0.686,
-    0.476
+    0.6854,
+    0.4775
    ]
   },
   "268168": {
@@ -139123,7 +139131,6 @@
    "ends": [
     "n3387"
    ],
-   "ends_told": true,
    "level": 24,
    "min_level": 10,
    "objectives": [
@@ -167252,7 +167259,6 @@
    "ends": [
     "n264797"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 60,
    "starts": [
@@ -167743,6 +167749,9 @@
    "zone": 616
   },
   "96422": {
+   "ends": [
+    "n264797"
+   ],
    "level": 60,
    "min_level": 60,
    "starts": [
@@ -169635,12 +169644,18 @@
   "96919": {
    "level": 60,
    "min_level": 60,
+   "starts": [
+    "n267525"
+   ],
    "title": "Field of Honor: Week 8",
    "zone": 1741
   },
   "96920": {
    "level": 0,
    "min_level": 60,
+   "starts": [
+    "n267525"
+   ],
    "title": "Field of Honor: Week 9"
   },
   "96921": {
@@ -179492,6 +179507,63 @@
    "xp": 650,
    "zone": 16606
   },
+  "98916": {
+   "ends": [
+    "n275276"
+   ],
+   "ends_told": true,
+   "kind": "pvp",
+   "level": 60,
+   "min_level": 50,
+   "money": 27000,
+   "rewards": [
+    [
+     276502,
+     1
+    ]
+   ],
+   "side": 2,
+   "title": "Take Full Control",
+   "xp": 9950,
+   "zone": 16606
+  },
+  "98917": {
+   "ends": [
+    "n275273"
+   ],
+   "ends_told": true,
+   "kind": "pvp",
+   "level": 60,
+   "min_level": 50,
+   "money": 27000,
+   "rewards": [
+    [
+     276504,
+     1
+    ]
+   ],
+   "side": 1,
+   "title": "Darkspear Island Domination",
+   "xp": 9950,
+   "zone": 16606
+  },
+  "98918": {
+   "ends": [
+    "n275273"
+   ],
+   "ends_told": true,
+   "kind": "pvp",
+   "level": 60,
+   "min_level": 50,
+   "money": 43350,
+   "side": 1,
+   "starts": [
+    "n275273"
+   ],
+   "title": "Conquering the Isles",
+   "xp": 9950,
+   "zone": 16606
+  },
   "98919": {
    "ends": [
     "n275276"
@@ -179501,6 +179573,10 @@
    "level": 60,
    "min_level": 50,
    "money": 43350,
+   "side": 2,
+   "starts": [
+    "n275276"
+   ],
    "title": "Conquering the Island",
    "xp": 9950,
    "zone": 16606
@@ -179533,6 +179609,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179567,6 +179644,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179601,6 +179679,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179647,6 +179726,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179678,6 +179758,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179781,6 +179862,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179806,6 +179888,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179850,6 +179933,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179871,6 +179955,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179902,6 +179987,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179933,6 +180019,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179975,6 +180062,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -179996,6 +180084,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -180018,6 +180107,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -180039,6 +180129,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -180066,6 +180157,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -180093,6 +180185,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
@@ -180120,6 +180213,7 @@
     ]
    ],
    "repeatable": true,
+   "side": 2,
    "starts": [
     "n268044"
    ],
