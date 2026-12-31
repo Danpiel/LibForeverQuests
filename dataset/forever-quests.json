@@ -28165,7 +28165,12 @@
    ]
   },
   "15732": {
-   "name": "Wonderform Operator"
+   "name": "Wonderform Operator",
+   "place": [
+    1411,
+    0.4998,
+    0.1364
+   ]
   },
   "16012": {
    "name": "Mokvar",
@@ -40868,8 +40873,8 @@
    "name": "Strahad Farsan",
    "place": [
     1413,
-    0.626,
-    0.354
+    0.6264,
+    0.3552
    ]
   },
   "6252": {
@@ -40943,8 +40948,8 @@
    "name": "Jorah Annison",
    "place": [
     1458,
-    0.766,
-    0.368
+    0.7604,
+    0.3765
    ]
   },
   "6294": {
@@ -60353,7 +60358,6 @@
    "ends": [
     "n6293"
    ],
-   "ends_told": true,
    "leads_in": [
     2996,
     3001
@@ -60404,7 +60408,6 @@
    "ends": [
     "n6293"
    ],
-   "ends_told": true,
    "level": 30,
    "min_level": 30,
    "objectives": [
@@ -72539,7 +72542,6 @@
    "ends": [
     "n6251"
    ],
-   "ends_told": true,
    "level": 30,
    "min_level": 30,
    "side": 2,
@@ -137187,7 +137189,6 @@
    "ends": [
     "n6746"
    ],
-   "ends_told": true,
    "level": 60,
    "min_level": 1,
    "money": 900,
