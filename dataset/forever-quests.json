@@ -37448,22 +37448,27 @@
    ]
   },
   "3743": {
-   "name": "Foulweald Warrior"
+   "name": "Foulweald Warrior",
+   "place": [
+    1440,
+    0.5662,
+    0.6299
+   ]
   },
   "3746": {
    "name": "Foulweald Den Watcher",
    "place": [
     1440,
-    0.5641,
-    0.6346
+    0.5613,
+    0.6365
    ]
   },
   "3749": {
    "name": "Foulweald Ursa",
    "place": [
     1440,
-    0.5674,
-    0.6325
+    0.5638,
+    0.6328
    ]
   },
   "375": {
@@ -179934,7 +179939,6 @@
    "ends": [
     "n268044"
    ],
-   "ends_told": true,
    "instances": [
     2981
    ],
@@ -180295,6 +180299,9 @@
    "zone": 616
   },
   "99042": {
+   "ends": [
+    "n268044"
+   ],
    "level": 60,
    "min_level": 60,
    "objectives": [
